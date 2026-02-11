@@ -1,0 +1,135 @@
+ @import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Uncial+Antiqua&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: #4E0F10;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    border-radius: 3%;
+}
+
+.logo h1{
+    color: aliceblue;
+    margin-left: 24px;
+    font-family: "Luckiest Guy", cursive;
+
+}
+
+.menu ul{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 20px;
+}
+
+li{
+    list-style: none;
+}
+
+.menu a{
+    color:white;
+    font-size: 22px;
+    text-decoration: none;
+
+}
+
+.info_section{
+    background-color:#BA1212;
+    display: flex;
+    padding: 16px;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.tracklist {
+    background-color:#BA1212;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: center;
+    position:relative;
+
+}
+
+.tracklist img{
+    position: absolute;
+    right: 10px;
+    width: 400px;
+    top: 50px;
+}
+
+.tracklist h2{
+    color: white;
+    font-size: 30px;
+     width: 100%;
+     text-align: center;
+     margin-bottom: 5%;
+     font-family: "Uncial Antiqua", system-ui;
+}
+
+
+
+
+.tracklist_content li{
+    color: white;
+    font-size: 26px;
+    display: flex;
+}
+
+.tracklist_content{
+    display: flex;
+    position: relative;
+}
+
+section img{
+    border-radius: 10%;
+    width: 50%;
+    align-self: center;
+    
+}
+
+
+
+.info_texto p{
+    color:white;
+    font-size: 26px;
+    padding:20px;
+    width: 70%;
+     font-family: "Roboto", sans-serif;
+}
+
+
+
+
+.info{
+    padding: 2% 5%;
+    background-color: #BA1212;
+}
+
+footer{
+    background-color: #4E0F10;
+}
+
+footer div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pie{
+    color: white;
+    align-items: center;
+    font-size: 20px;
+}
